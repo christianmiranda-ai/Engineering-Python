@@ -2,7 +2,7 @@
 
 import math
 
-# Problem 1.2: industrial furnace problem
+# Problem 1.2: conducting rod
 
 # givens: T_surr, dia_o, T_surf, e, h
 # governing equations: fouriers law
