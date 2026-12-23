@@ -40,7 +40,7 @@ class all:
             self.e*self.stef*self.A*((self.T_out**4)-(self.T_sur**4))
          )
 
-    def solveAll(self): # had some trouble here, i was trying to embed this process into qCond but its easier this way
+    def solveAll(self): # had a lot of trouble here, i was trying to embed this process into qCond but its easier this way
          qBalance = sp.Eq((self.qCond()),(self.qConv()+self.qRad()))
          return sp.solve(qBalance,self.T_in)
 
